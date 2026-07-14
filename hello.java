@@ -1,6 +1,7 @@
-import java.util;
-  class greet{
-    public static void main(String[] args){
-      System.out.println("hello everyone");
+import java.util.*;
+
+class Greet {
+    public static void main(String[] args) {
+        System.out.println("Hello everyone");
     }
-  }
+}
